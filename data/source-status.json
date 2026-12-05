@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-05T13:08:23.534Z",
+  "generated_at": "2026-12-05T21:49:09.619Z",
   "sites": [
     {
       "site_id": "techurls",
       "site_name": "TechURLs",
       "ok": true,
       "item_count": 405,
-      "duration_ms": 288,
+      "duration_ms": 271,
       "error": null
     },
     {
@@ -14,7 +14,7 @@
       "site_name": "Buzzing",
       "ok": true,
       "item_count": 744,
-      "duration_ms": 327,
+      "duration_ms": 304,
       "error": null
     },
     {
@@ -22,7 +22,7 @@
       "site_name": "Info Flow",
       "ok": false,
       "item_count": 0,
-      "duration_ms": 5694,
+      "duration_ms": 7033,
       "error": "HTTP 502"
     },
     {
@@ -30,7 +30,7 @@
       "site_name": "BestBlogs",
       "ok": true,
       "item_count": 0,
-      "duration_ms": 554,
+      "duration_ms": 352,
       "error": null
     },
     {
@@ -38,15 +38,15 @@
       "site_name": "TopHub",
       "ok": true,
       "item_count": 2979,
-      "duration_ms": 1040,
+      "duration_ms": 621,
       "error": null
     },
     {
       "site_id": "zeli",
       "site_name": "Zeli",
       "ok": true,
-      "item_count": 69,
-      "duration_ms": 799,
+      "item_count": 67,
+      "duration_ms": 714,
       "error": null
     },
     {
@@ -54,7 +54,7 @@
       "site_name": "AI HubToday",
       "ok": false,
       "item_count": 0,
-      "duration_ms": 5569,
+      "duration_ms": 5689,
       "error": "fetch failed"
     },
     {
@@ -62,7 +62,7 @@
       "site_name": "AIbase",
       "ok": true,
       "item_count": 20,
-      "duration_ms": 1355,
+      "duration_ms": 1630,
       "error": null
     },
     {
@@ -70,7 +70,7 @@
       "site_name": "AI今日热榜",
       "ok": true,
       "item_count": 0,
-      "duration_ms": 296,
+      "duration_ms": 81,
       "error": null
     },
     {
@@ -78,7 +78,7 @@
       "site_name": "NewsNow",
       "ok": true,
       "item_count": 124,
-      "duration_ms": 1026,
+      "duration_ms": 852,
       "error": null
     }
   ],
@@ -91,9 +91,9 @@
     "bestblogs",
     "aihot"
   ],
-  "fetched_raw_items": 4341,
-  "items_before_topic_filter": 16441,
-  "items_in_24h": 469,
+  "fetched_raw_items": 4339,
+  "items_before_topic_filter": 16932,
+  "items_in_24h": 393,
   "rss_opml": {
     "enabled": false,
     "path": null,
